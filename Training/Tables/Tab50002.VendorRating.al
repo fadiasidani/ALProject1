@@ -19,7 +19,7 @@ table 50002 "Vendor Rating"
     {
         key(PK; "Code")
         {
-            Clustered = true;
+
         }
     }
 }
